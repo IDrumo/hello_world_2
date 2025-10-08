@@ -1,0 +1,17 @@
+# Конфигурация
+.repo_config
+
+# Сборка
+build/
+*.out
+*.o
+
+# Исполняемые файлы
+/bin/
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
